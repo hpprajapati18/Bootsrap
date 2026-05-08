@@ -1,0 +1,296 @@
+:root {
+  --rcb-red: #cb202d;
+  --rcb-dark: #0f0b1f;
+  --rcb-gold: #ffc107;
+  --rcb-gray: #b0b0c0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: url('https://www.probatsman.com/wp-content/uploads/2025/06/Royal-Challengers-Bengaluru-IPL-2025-Champions.jpg') center/cover fixed no-repeat;
+  color: #f8f9fa;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 4, 23, 0.65);
+  pointer-events: none;
+  z-index: -1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  position: relative;
+  z-index: 10;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(203,32,45,0.95), rgba(255,193,7,0.9));
+  color: #0f0b1f;
+  border-radius: 16px;
+  font-weight: 900;
+}
+
+.hero-section {
+  min-height: 90vh;
+  background: radial-gradient(circle at top, rgba(203,32,45,0.55), transparent 22%),
+    linear-gradient(180deg, rgba(15,11,31,0.9), rgba(0,0,0,0.96) 70%),
+    url('https://www.probatsman.com/wp-content/uploads/2025/06/Royal-Challengers-Bengaluru-IPL-2025-Champions.jpg') center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.news-section .news-card {
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.news-section .news-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 193, 7, 0.45);
+}
+
+.update-banner {
+  max-width: 840px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(12,8,27,0.6), rgba(12,8,27,0.9));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.24em;
+  opacity: 0.9;
+}
+
+.hero-section h1 {
+  letter-spacing: -0.04em;
+}
+
+.hero-section .lead {
+  max-width: 720px;
+}
+
+.hero-stats {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 2rem);
+  max-width: 1080px;
+  z-index: 2;
+}
+
+.stat-card {
+  min-width: 180px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+}
+
+.features-section,
+.fixtures-section,
+.gallery-section,
+.pulse-section,
+.contact-section,
+.squad-section {
+  position: relative;
+  background-image: url('https://www.probatsman.com/wp-content/uploads/2025/06/Royal-Challengers-Bengaluru-IPL-2025-Champions.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.features-section::before,
+.fixtures-section::before,
+.gallery-section::before,
+.pulse-section::before,
+.contact-section::before,
+.squad-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(12, 8, 27, 0.8);
+  z-index: 0;
+}
+
+.features-section > .container,
+.fixtures-section > .container,
+.gallery-section > .container,
+.pulse-section > .container,
+.contact-section > .container,
+.squad-section > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.feature-card {
+  background: #10101e;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  color: var(--rcb-gold);
+  margin-bottom: 1rem;
+}
+
+.section-header h2 {
+  font-size: clamp(2rem, 2.4vw, 3rem);
+}
+
+.squad-section {
+  background: linear-gradient(180deg, #0f0b1f 0%, #090714 100%);
+}
+
+.player-card,
+.team-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.player-card:hover,
+.team-card:hover,
+.news-section .news-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,193,7,0.45);
+}
+
+.team-card h3,
+.roster-header h3 {
+  letter-spacing: 0.02em;
+}
+
+.roster-header {
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.player-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(203,32,45,0.12);
+  color: var(--rcb-gold);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.fixture-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.pulse-section {
+  background: linear-gradient(135deg, rgba(203,32,45,0.86), rgba(15,11,31,0.98));
+  background-image: url('https://www.probatsman.com/wp-content/uploads/2025/06/Royal-Challengers-Bengaluru-IPL-2025-Champions.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.stadium-card {
+  min-height: 320px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.13), rgba(0,0,0,0.48)), url('https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  position: relative;
+}
+
+.stadium-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.32);
+}
+
+.gallery-card {
+  min-height: 260px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.gallery-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.6));
+}
+
+.gallery-text {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.subscribe-form {
+  background: rgba(255,255,255,0.08);
+}
+
+.subscribe-form .form-control {
+  border-radius: 0.85rem;
+  background: rgba(255,255,255,0.92);
+}
+
+.footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-links a {
+  color: #ced4da;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffc107;
+}
+
+@media (max-width: 767.98px) {
+  .hero-stats {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-section {
+    min-height: 75vh;
+    padding-top: 4rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+}
