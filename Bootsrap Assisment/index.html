@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Interaction System - Hashcrypt Technologies</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-gradient sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-building me-2"></i>Hashcrypt Technologies
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="submissions.html">
+                            <i class="fas fa-list me-1"></i>View Submissions
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="header-section py-5 text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold mb-3">Customer Interaction System</h1>
+                    <p class="lead mb-0">Digitized Customer Support Management Platform</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="fas fa-headset display-1 text-opacity-50"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Image Slider Section -->
+    <section class="slider-section py-4 bg-light">
+        <div class="container">
+            <div id="carouselSlider" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselSlider" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselSlider" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselSlider" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner rounded">
+                    <div class="carousel-item active">
+                        <div class="slider-placeholder bg-primary d-flex align-items-center justify-content-center text-white">
+                            <div class="text-center">
+                                <i class="fas fa-users fa-3x mb-3"></i>
+                                <h5>Efficient Customer Support</h5>
+                                <p>Fast and reliable support system</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slider-placeholder bg-success d-flex align-items-center justify-content-center text-white">
+                            <div class="text-center">
+                                <i class="fas fa-cloud fa-3x mb-3"></i>
+                                <h5>Cloud-Based Solution</h5>
+                                <p>Secure and scalable infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slider-placeholder bg-info d-flex align-items-center justify-content-center text-white">
+                            <div class="text-center">
+                                <i class="fas fa-check-circle fa-3x mb-3"></i>
+                                <h5>Quality Assurance</h5>
+                                <p>Guaranteed customer satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselSlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselSlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <main class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Login Form -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0 form-card">
+                        <div class="card-header bg-gradient-primary text-white py-4">
+                            <h4 class="mb-0">
+                                <i class="fas fa-sign-in-alt me-2"></i>Login Form
+                            </h4>
+                        </div>
+                        <div class="card-body p-4">
+                            <form id="loginForm" novalidate>
+                                <!-- Username Field -->
+                                <div class="mb-3">
+                                    <label for="loginUsername" class="form-label fw-bold">
+                                        <i class="fas fa-user me-2 text-primary"></i>Username
+                                    </label>
+                                    <input type="text" class="form-control form-control-lg" id="loginUsername" 
+                                           placeholder="Enter your username" required>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Username is required
+                                    </div>
+                                </div>
+
+                                <!-- Password Field -->
+                                <div class="mb-4">
+                                    <label for="loginPassword" class="form-label fw-bold">
+                                        <i class="fas fa-lock me-2 text-primary"></i>Password
+                                    </label>
+                                    <input type="password" class="form-control form-control-lg" id="loginPassword" 
+                                           placeholder="Enter your password" required>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Password is required
+                                    </div>
+                                </div>
+
+                                <!-- Form Actions -->
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-lg btn-primary fw-bold">
+                                        <i class="fas fa-sign-in-alt me-2"></i>Login
+                                    </button>
+                                    <button type="reset" class="btn btn-lg btn-secondary fw-bold">
+                                        <i class="fas fa-redo me-2"></i>Clear
+                                    </button>
+                                </div>
+
+                                <!-- Success Message -->
+                                <div class="alert alert-success alert-dismissible fade show mt-3 d-none" 
+                                     id="loginSuccessMsg" role="alert">
+                                    <i class="fas fa-check-circle me-2"></i>
+                                    <strong>Login Successful!</strong> Welcome back.
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account Form -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card shadow-lg border-0 form-card">
+                        <div class="card-header bg-gradient-secondary text-white py-4">
+                            <h4 class="mb-0">
+                                <i class="fas fa-user-plus me-2"></i>Account & Complaint Form
+                            </h4>
+                        </div>
+                        <div class="card-body p-4">
+                            <form id="accountForm" novalidate>
+                                <!-- Name Field -->
+                                <div class="mb-3">
+                                    <label for="fullName" class="form-label fw-bold">
+                                        <i class="fas fa-user me-2 text-success"></i>Full Name
+                                    </label>
+                                    <input type="text" class="form-control form-control-lg" id="fullName" 
+                                           placeholder="Enter your full name" required>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Full name is required
+                                    </div>
+                                </div>
+
+                                <!-- Email Field -->
+                                <div class="mb-3">
+                                    <label for="email" class="form-label fw-bold">
+                                        <i class="fas fa-envelope me-2 text-success"></i>Email Address
+                                    </label>
+                                    <input type="email" class="form-control form-control-lg" id="email" 
+                                           placeholder="Enter a valid email address" required>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Please enter a valid email address
+                                    </div>
+                                </div>
+
+                                <!-- Phone Field -->
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label fw-bold">
+                                        <i class="fas fa-phone me-2 text-success"></i>Phone Number
+                                    </label>
+                                    <input type="tel" class="form-control form-control-lg" id="phone" 
+                                           placeholder="Enter 10-digit phone number" maxlength="10" required>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Phone must be exactly 10 digits
+                                    </div>
+                                </div>
+
+                                <!-- Vehicle Type Field -->
+                                <div class="mb-3">
+                                    <label for="vehicle" class="form-label fw-bold">
+                                        <i class="fas fa-car me-2 text-success"></i>Vehicle Type
+                                    </label>
+                                    <select class="form-select form-select-lg" id="vehicle" required>
+                                        <option value="" selected disabled>Select a vehicle type</option>
+                                        <option value="Car">Car</option>
+                                        <option value="SUV">SUV</option>
+                                        <option value="Truck">Truck</option>
+                                        <option value="Bike">Bike</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Please select a vehicle type
+                                    </div>
+                                </div>
+
+                                <!-- Complaint Textarea -->
+                                <div class="mb-3">
+                                    <label for="complaint" class="form-label fw-bold">
+                                        <i class="fas fa-comment me-2 text-success"></i>Complaint Description
+                                    </label>
+                                    <textarea class="form-control form-control-lg" id="complaint" rows="3" 
+                                              placeholder="Describe your complaint in detail" required></textarea>
+                                    <div class="invalid-feedback d-block mt-2">
+                                        <i class="fas fa-exclamation-circle me-1"></i>Complaint description is required
+                                    </div>
+                                </div>
+
+                                <!-- Form Actions -->
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-lg btn-success fw-bold">
+                                        <i class="fas fa-paper-plane me-2"></i>Submit Complaint
+                                    </button>
+                                    <button type="reset" class="btn btn-lg btn-secondary fw-bold">
+                                        <i class="fas fa-redo me-2"></i>Clear Form
+                                    </button>
+                                </div>
+
+                                <!-- Success Message -->
+                                <div class="alert alert-success alert-dismissible fade show mt-3 d-none" 
+                                     id="formSuccessMsg" role="alert">
+                                    <i class="fas fa-check-circle me-2"></i>
+                                    <strong>Success!</strong> Your complaint has been submitted successfully.
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Information Cards Section -->
+            <div class="row mt-5">
+                <div class="col-md-4 mb-3">
+                    <div class="info-card card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="fas fa-lightning-bolt fa-2x text-warning mb-3"></i>
+                            <h5 class="card-title fw-bold">Fast Processing</h5>
+                            <p class="card-text text-muted">Your complaints are processed quickly and efficiently</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="info-card card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="fas fa-lock fa-2x text-danger mb-3"></i>
+                            <h5 class="card-title fw-bold">Secure & Private</h5>
+                            <p class="card-text text-muted">Your data is encrypted and stored securely</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="info-card card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <i class="fas fa-headset fa-2x text-info mb-3"></i>
+                            <h5 class="card-title fw-bold">24/7 Support</h5>
+                            <p class="card-text text-muted">Our support team is always available to help</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2024 Hashcrypt Technologies Pvt. Ltd. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        <a href="#" class="text-decoration-none text-white-50 me-3">Privacy Policy</a>
+                        <a href="#" class="text-decoration-none text-white-50">Contact Us</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
